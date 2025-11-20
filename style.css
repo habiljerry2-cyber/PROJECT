@@ -1,0 +1,75 @@
+/* General Layout and Background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e6f7ff 0%, #cceeff 100%); /* Blue gradient background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Profile Card Styling */
+.profile-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 50, 100, 0.2); /* Stronger, blue-tinted shadow */
+    width: 400px;
+    text-align: center;
+    transform: rotate(1deg); /* Slight rotation for an "interesting" look */
+}
+
+/* Heading Style */
+h1 {
+    color: #004d99; /* Darker blue */
+    border-bottom: 3px dashed #007bff;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+/* New: Motto Style */
+.motto {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+    background-color: #fffacd; /* Light yellow background to make it stand out */
+    padding: 5px;
+    border-radius: 5px;
+}
+
+/* New: Positive Traits (Tags) Styling */
+.trait {
+    background-color: #28a745; /* Green for "good things" */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    display: inline-block;
+    font-weight: bold;
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+/* New: Hover Effect (Makes it dynamic!) */
+.trait:hover {
+    background-color: #1e7e34; /* Darker green on hover */
+    cursor: pointer;
+    transform: scale(1.05); /* Slightly bigger on mouse over */
+}
+
+/* Favorite Color and Sports (Updated) */
+#blue-text {
+    color: #007bff;
+    font-weight: 900; /* Extra bold */
+    font-size: 1.2em;
+}
+
+.sport {
+    background-color: #007bff;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 5px;
+    margin: 5px;
+    display: inline-block;
+}
